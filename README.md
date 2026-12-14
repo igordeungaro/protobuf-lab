@@ -153,3 +153,12 @@ Developer Community
 
 To be alerted to upcoming changes in Protocol Buffers and connect with protobuf developers and users,
 [join the Google Group](https://groups.google.com/g/protobuf).
+
+---
+
+### Créditos e fonte original
+
+Este repositório é um fork de [protocolbuffers/protobuf](https://github.com/protocolbuffers/protobuf), criado e mantido pelos autores originais. Todo o crédito é deles.  
+Licença: própria do projeto (ver o arquivo LICENSE) (mantida sem alterações).
+
+**Fonte original:** https://github.com/protocolbuffers/protobuf
